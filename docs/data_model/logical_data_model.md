@@ -1,4 +1,4 @@
-Logical Data Model
+# Logical Data Model
 
 ## 1. Purpose
 
