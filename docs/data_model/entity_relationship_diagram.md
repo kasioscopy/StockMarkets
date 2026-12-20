@@ -1,4 +1,4 @@
-# MarketPulse — Entity Relationship Diagram
+# Entity Relationship Diagram
 
 ## 1. Purpose
 
